@@ -13,13 +13,8 @@ code: GeckoLib models, box-UV textures painted by procedure, and animations for 
 `reptiles.py`, `small.py`, built with `core.py`, `paints.py` and `rigs.py`), plus item sprites and block models
 (`sprites.py`). It checks the result against the code: every bone the renderers look up, every animation they play
 and every texture path they use. `python tools/art/preview.py <dir>` renders sheets of the models and items to check
-them by eye. The animal sounds are cut by `tools/sounds/build.py` from public-domain and
-CC0 recordings (BigSoundBank, the US Fish and Wildlife Service, Yellowstone National Park; listed in
-`CREDITS-SOUNDS.md`), as Minecraft's own are made from recordings: real calls of the animal where one exists, and
-for the lion, hyena, hippo, rhino, giraffe, ostrich and vulture, related recordings changed in pitch to fit. It needs
-ffmpeg, and downloads the recordings to `build/sound-sources` after checking their licence. The generator then writes
-`sounds.json` (our sounds, or vanilla ones for eggs, buckets, flops and the like), the language file, and our own
-loot, recipes and tags. A resource pack can replace any of it at the same paths.
+them by eye. The generator then writes the sounds (mapped to vanilla sounds), the language file, and our own loot,
+recipes and tags. A resource pack can replace any of it at the same paths.
 
 ## Changes for 1.16.5
 
