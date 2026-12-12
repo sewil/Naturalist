@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/lily_pad",
+  "textures": {
+    "particle": "naturalist:block/duckweed",
+    "texture": "naturalist:block/duckweed"
+  }
+}

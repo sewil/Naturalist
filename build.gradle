@@ -1,53 +1,79 @@
+import org.objectweb.asm.ClassReader
+import org.objectweb.asm.ClassWriter
+import org.objectweb.asm.commons.ClassRemapper
+import org.objectweb.asm.commons.SimpleRemapper
+import java.util.zip.ZipEntry
+import java.util.zip.ZipFile
+import java.util.zip.ZipOutputStream
+
 plugins {
-    id "architectury-plugin" version "3.4-SNAPSHOT"
-    id "dev.architectury.loom" version "0.12.0-SNAPSHOT" apply false
+    id 'fabric-loom' version "${loom_version}"
 }
 
-architectury {
-    minecraft = rootProject.minecraft_version
+// Port of Naturalist to Minecraft 1.16.5 (Fabric): compiled for Java 8, built by Gradle on any newer JDK.
+// Uses Mojang's official names, like upstream, so the code stays close to the 1.19.2 original.
+base { archivesName = project.archives_base_name }
+version = project.mod_version
+group = project.maven_group
+
+repositories {
+    mavenCentral()
 }
 
-subprojects {
-    apply plugin: "dev.architectury.loom"
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    modImplementation files(patchedGeckoLib())
+    compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
+    compileOnly 'org.jetbrains:annotations:24.1.0'
+}
 
-    loom {
-        silentMojangMappingsLicense()
+// GeckoLib's GeoProjectilesRenderer declares its own getTextureLocation(Entity), which clashes with
+// EntityRenderer.getTextureLocation under Mojang's names, so Loom can't remap it. Rename GeckoLib's method
+// in a local copy of the jar (Naturalist doesn't use that renderer); in-game the real GeckoLib jar is used.
+def patchedGeckoLib() {
+    def out = file("build/patched/geckolib-fabric-1.16.5-${project.geckolib_version}-patched.jar")
+    if (out.exists()) return out
+    def original = file("build/patched/geckolib-fabric-1.16.5-${project.geckolib_version}.jar")
+    if (!original.exists()) {
+        original.parentFile.mkdirs()
+        new URL(project.geckolib_url).withInputStream { original.bytes = it.bytes }
     }
-
-    dependencies {
-        minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
-        // The following line declares the mojmap mappings, you may use other mappings as well
-        mappings loom.layered() {
-            officialMojangMappings()
-            parchment("org.parchmentmc.data:parchment-1.19.2:${rootProject.parchment_version}")
+    def remapper = new SimpleRemapper([
+        'software/bernie/geckolib3/renderer/geo/GeoProjectilesRenderer.getTextureLocation(Lnet/minecraft/class_1297;)Lnet/minecraft/class_2960;': 'getGeoTextureLocation'
+    ])
+    out.parentFile.mkdirs()
+    new ZipFile(original).withCloseable { zip ->
+        new ZipOutputStream(new FileOutputStream(out)).withCloseable { zos ->
+            zip.entries().each { ZipEntry e ->
+                byte[] bytes = zip.getInputStream(e).bytes
+                if (e.name.endsWith('.class')) {
+                    def writer = new ClassWriter(0)
+                    new ClassReader(bytes).accept(new ClassRemapper(writer, remapper), 0)
+                    bytes = writer.toByteArray()
+                }
+                zos.putNextEntry(new ZipEntry(e.name))
+                zos.write(bytes)
+                zos.closeEntry()
+            }
         }
     }
+    return out
 }
 
-allprojects {
-    apply plugin: "java"
-    apply plugin: "architectury-plugin"
-    apply plugin: "maven-publish"
+processResources {
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") { expand "version": project.version }
+}
 
-    archivesBaseName = rootProject.archives_base_name
-    version = "${rootProject.mod_version}-${rootProject.minecraft_version}"
-    group = rootProject.maven_group
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 8
+    it.options.encoding = 'UTF-8'
+    it.options.compilerArgs += ["-Xmaxerrs", "5000"]
+}
 
-    repositories {
-        // Parchment
-        maven { url "https://maven.parchmentmc.org" }
-        // GeckoLib
-        maven { url 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
-        maven { url "https://maven.shedaniel.me/" }
-        maven { url "https://cursemaven.com" }
-    }
-
-    tasks.withType(JavaCompile) {
-        options.encoding = "UTF-8"
-        options.release = 17
-    }
-
-    java {
-        withSourcesJar()
-    }
+jar {
+    from("LICENSE") { rename { "${it}_${project.base.archivesName.get()}" } }
 }

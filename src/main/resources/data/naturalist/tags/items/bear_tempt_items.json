@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sweet_berries",
+    "minecraft:honeycomb",
+    "minecraft:honey_bottle",
+    "minecraft:salmon",
+    "minecraft:cod"
+  ]
+}

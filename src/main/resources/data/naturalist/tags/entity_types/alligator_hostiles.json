@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:chicken",
+    "minecraft:rabbit",
+    "naturalist:duck",
+    "naturalist:boar",
+    "naturalist:catfish",
+    "naturalist:bass"
+  ]
+}

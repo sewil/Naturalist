@@ -1,0 +1,27 @@
+package com.starfish_studios.naturalist.client.renderer;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.blaze3d.vertex.VertexConsumer;
+import com.starfish_studios.naturalist.client.model.MothModel;
+import com.starfish_studios.naturalist.common.entity.Moth;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.entity.EntityRenderDispatcher;
+import net.minecraft.resources.ResourceLocation;
+import org.jetbrains.annotations.Nullable;
+import software.bernie.geckolib3.renderer.geo.GeoEntityRenderer;
+
+@Environment(EnvType.CLIENT)
+public class MothRenderer extends GeoEntityRenderer<Moth> {
+    public MothRenderer(EntityRenderDispatcher renderManager) {
+        super(renderManager, new MothModel());
+        this.shadowRadius = 0.4F;
+    }
+
+    @Override
+    public RenderType getRenderType(Moth animatable, float partialTicks, PoseStack stack, @Nullable MultiBufferSource renderTypeBuffer, @Nullable VertexConsumer vertexBuilder, int packedLightIn, ResourceLocation textureLocation) {
+        return RenderType.entityCutoutNoCull(textureLocation);
+    }
+}

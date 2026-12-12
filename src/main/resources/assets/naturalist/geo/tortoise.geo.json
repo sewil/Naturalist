@@ -1,0 +1,506 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.naturalist.tortoise",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 3.4,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.4375,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0,
+            6.65,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.76,
+                2.8,
+                -8.64
+              ],
+              "size": [
+                11.52,
+                7.7,
+                17.28
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -9.312000000000001
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.36,
+                4.34,
+                -16.03
+              ],
+              "size": [
+                6.72,
+                6.72,
+                6.72
+              ],
+              "uv": [
+                0,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg0",
+          "parent": "body",
+          "pivot": [
+            -4.608,
+            2.8000000000000003,
+            -6.336
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.76,
+                0,
+                -7.49
+              ],
+              "size": [
+                2.3,
+                2.8,
+                2.3
+              ],
+              "uv": [
+                64,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg1",
+          "parent": "body",
+          "pivot": [
+            4.608,
+            2.8000000000000003,
+            -6.336
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.46,
+                0,
+                -7.49
+              ],
+              "size": [
+                2.3,
+                2.8,
+                2.3
+              ],
+              "uv": [
+                64,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg2",
+          "parent": "body",
+          "pivot": [
+            -4.608,
+            2.8000000000000003,
+            6.336
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.76,
+                0,
+                5.18
+              ],
+              "size": [
+                2.3,
+                2.8,
+                2.3
+              ],
+              "uv": [
+                64,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg3",
+          "parent": "body",
+          "pivot": [
+            4.608,
+            2.8000000000000003,
+            6.336
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.46,
+                0,
+                5.18
+              ],
+              "size": [
+                2.3,
+                2.8,
+                2.3
+              ],
+              "uv": [
+                64,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "antlers",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "baby_horn",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "baby_tusks",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "basilisk_body",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "basilisk_tail",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "beardie_body",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "beardie_head",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "big_horn",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "blue_morpho",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "botjaw",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "cabbage_white",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "chests",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "clouded_yellow",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "domestic_silk",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "gecko",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "leftEar",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "left_ear",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "left_eye",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "left_wing",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "mane",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "monarch",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "polyphemus",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "rightEar",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "right_ear",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "right_eye",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "right_wing",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "saddle",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "small_horn",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "snout",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "swallowtail",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "tail",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "tail2",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "tail4",
+          "parent": "body",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "trunk4",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        },
+        {
+          "name": "tusks",
+          "parent": "head",
+          "pivot": [
+            0,
+            7.700000000000001,
+            -12.672
+          ]
+        }
+      ]
+    }
+  ]
+}

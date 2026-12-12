@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R ",
+    " G"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:fishing_rod"
+    },
+    "G": {
+      "item": "naturalist:grub"
+    }
+  },
+  "result": {
+    "item": "naturalist:grub_on_a_stick"
+  }
+}

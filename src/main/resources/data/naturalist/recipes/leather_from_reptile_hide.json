@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "naturalist:reptile_hide"
+    },
+    {
+      "item": "naturalist:reptile_hide"
+    }
+  ],
+  "result": {
+    "item": "minecraft:leather"
+  }
+}

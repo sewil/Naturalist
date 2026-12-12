@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:grass_block",
+    "minecraft:water",
+    "minecraft:sand",
+    "minecraft:dirt",
+    "minecraft:lily_pad",
+    "naturalist:duckweed",
+    "naturalist:cattail"
+  ]
+}

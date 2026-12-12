@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "naturalist",
+  "version": "${version}",
+  "name": "Naturalist (1.16.5 port)",
+  "description": "Enhances the overworld by adding new wildlife with unique behavior! Unofficial port of the code to 1.16.5; the original art, sounds and data are not included.",
+  "authors": ["Starfish Studios"],
+  "contributors": ["sewil (1.16.5 port)"],
+  "contact": {
+    "sources": "https://github.com/sewil/Naturalist",
+    "homepage": "https://github.com/crispytwig/Naturalist"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.starfish_studios.naturalist.fabric.NaturalistFabric"],
+    "client": ["com.starfish_studios.naturalist.fabric.NaturalistFabricClient"]
+  },
+  "mixins": ["naturalist.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "fabric": "*",
+    "minecraft": "1.16.x",
+    "geckolib3": "*",
+    "java": ">=8"
+  }
+}

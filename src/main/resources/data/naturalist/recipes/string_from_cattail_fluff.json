@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "naturalist:cattail_fluff"
+    },
+    {
+      "item": "naturalist:cattail_fluff"
+    },
+    {
+      "item": "naturalist:cattail_fluff"
+    }
+  ],
+  "result": {
+    "item": "minecraft:string"
+  }
+}

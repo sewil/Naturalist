@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "naturalist:zebra",
+    "naturalist:giraffe",
+    "naturalist:boar",
+    "naturalist:deer"
+  ]
+}

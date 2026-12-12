@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:beef",
+    "minecraft:porkchop",
+    "minecraft:mutton",
+    "minecraft:chicken",
+    "minecraft:rotten_flesh",
+    "naturalist:venison",
+    "naturalist:duck",
+    "naturalist:drumstick"
+  ]
+}

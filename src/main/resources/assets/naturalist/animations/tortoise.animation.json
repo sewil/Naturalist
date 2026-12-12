@@ -1,0 +1,81 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "tortoise.dig": {
+      "loop": false,
+      "animation_length": 1.0,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              -1.5,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "tortoise.hide": {
+      "loop": false,
+      "animation_length": 1.0,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              -1.5,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "tortoise.hurt": {
+      "loop": false,
+      "animation_length": 1.0,
+      "bones": {}
+    },
+    "tortoise.sit": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              -1.5,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "tortoise.walk": {
+      "loop": true,
+      "animation_length": 0.5,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.25": [
+              0,
+              0.3,
+              0
+            ],
+            "0.5": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "geckolib_format_version": 2
+}

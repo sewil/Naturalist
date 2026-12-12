@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.starfish_studios.naturalist.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "ClientPacketListenerMixin"
+  ],
+  "mixins": [
+    "BottleItemMixin",
+    "CreeperMixin",
+    "CropBlockMixin",
+    "LivingEntityAccessor",
+    "MapItemMixin",
+    "MonsterMixin",
+    "ZombieMixin",
+    "fabric.PotionBrewingInvoker",
+    "fabric.SpawnPlacementsInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
