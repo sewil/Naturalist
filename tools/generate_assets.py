@@ -5,7 +5,8 @@ them. Everything here is original to the port:
 
 - art (tools/art/build.py): box models for GeckoLib with the bones the code looks up, animations with the names the
   code plays, painted textures, and item and block models and textures,
-- sounds.json, which maps each sound event onto a fitting vanilla sound,
+- sounds.json, which points each sound event at our own sounds (built by tools/sounds/build.py from public-domain
+  recordings) or, where there are none, at a fitting vanilla sound,
 - English names, and the loot tables, recipes and tags the code expects.
 
 Run from the repository root:  python tools/generate_assets.py
@@ -95,9 +96,15 @@ def generate_sounds():
     pairs = registered(os.path.join('core', 'registry', 'NaturalistSoundEvents.java'),
                        r'registerSoundEvent\("([a-z_.]+)".*?MOD_ID, "([a-z_.]+)"')
     sounds = {}
+    own = os.path.join(ASSETS, 'sounds')
     for name, location in pairs:
-        entry = {'sounds': [{'name': 'minecraft:' + vanilla_sound(name), 'type': 'event'}],
-                 'subtitle': 'subtitles.naturalist.' + name}
+        folder = os.path.join(own, name)
+        if os.path.isdir(folder):   # our own sounds, from tools/sounds/build.py
+            files = sorted(f[:-4] for f in os.listdir(folder) if f.endswith('.ogg'))
+            plays = [f'naturalist:{name}/{f}' for f in files]
+        else:
+            plays = [{'name': 'minecraft:' + vanilla_sound(name), 'type': 'event'}]
+        entry = {'sounds': plays, 'subtitle': 'subtitles.naturalist.' + name}
         sounds[name] = entry
         sounds[location] = entry
     write(os.path.join(ASSETS, 'sounds.json'), sounds)

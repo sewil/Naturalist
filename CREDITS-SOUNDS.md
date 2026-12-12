@@ -1,0 +1,58 @@
+# Sound credits
+
+The animal sounds in `src/main/resources/assets/naturalist/sounds` are cut from these recordings, all public domain or CC0, by `tools/sounds/build.py` (which recipe uses which is in `tools/sounds/sources.py`). None of them are Naturalist's own sounds. Sounds not listed here play vanilla Minecraft sounds.
+
+- Ducks — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/ducks-s0276.html
+- Bleating Goat #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/bleating-goat-1-s0279.html
+- Neighing of a Horse #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/neighing-of-a-horse-1-s0284.html
+- Breath of a horse #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/breath-of-a-horse-1-s0285.html
+- Breath of a horse #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/breath-of-a-horse-2-s0286.html
+- Breath horse #3 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/breath-horse-3-s0287.html
+- Cow Moos #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/cow-moos-s0546.html
+- Young bird — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/young-bird-s0692.html
+- One frog — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/one-frog-s0819.html
+- Neighing Horse #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/neighing-horse-2-s0859.html
+- Hen scared — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/hen-scared-s1040.html
+- Young goat #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/young-goat-1-s1378.html
+- Young goat #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/young-goat-2-s1379.html
+- Dogs barking and crying #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/dogs-barking-and-crying-1-s1544.html
+- Donkey, braying #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/donkey-braying-1-s1549.html
+- Donkey, braying #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/donkey-braying-2-s1550.html
+- Donkey, Braying #3 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/donkey-braying-3-s1551.html
+- Grumpy pig, with the mouth #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/grumpy-pig-1-s1658.html
+- Grumpy Pig, with the Mouth #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/grumpy-pig-2-s1659.html
+- Robin #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/robin-1-s1667.html
+- Robin #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/robin-2-s1668.html
+- Robin #3 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/robin-3-s1669.html
+- Robin #4 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/robin-4-s1670.html
+- Tawny Owl #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/tawny-owl-1-s1763.html
+- Tawny Owl #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/tawny-owl-2-s1764.html
+- Flying Melolonthinae — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/flying-melolonthinae-s1833.html
+- Cat roar #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/cat-roar-1-s1881.html
+- Cat roar #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/cat-roar-2-s1882.html
+- Growling cat #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/growling-cat-1-s1885.html
+- Growling cat #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/growling-cat-2-s1886.html
+- Cow moos #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/cow-moos-2-s2382.html
+- Dog singing #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/dog-singing-1-s2450.html
+- Crow #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/crow-1-s2764.html
+- Eurasian Jay #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/eurasian-jay-1-s3453.html
+- Eurasian Jay #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/eurasian-jay-2-s3454.html
+- Carrion crow #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/carrion-crow-1-s3461.html
+- Eurasian blackcap #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/eurasian-blackcap-1-s3466.html
+- Common Blackbird #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/common-blackbird-2-s3474.html
+- Common Blackbird #3 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/common-blackbird-3-s3476.html
+- Common Blackbird #5 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/common-blackbird-5-s3478.html
+- Sika deer rut call #1 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/sika-deer-rut-call-1-s3617.html
+- Sika deer rut call #2 — Joseph Sardin, BigSoundBank, CC0: https://bigsoundbank.com/sika-deer-rut-call-2-s3618.html
+- Alligatorbellow1.ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:Alligatorbellow1.ogg
+- 27alligator2bellow.ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:27alligator2bellow.ogg
+- Elkbellow.ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:Elkbellow.ogg
+- Goldfinch.ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:Goldfinch.ogg
+- Yellowstone sound library - Grizzly Bear Eating - 001.mp3 — NPS & MSU Acoustic Atlas / Jennifer Jerrett, Public domain: https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bear_Eating_-_001.mp3
+- Yellowstone sound library - Grizzly Bear Eating - 002.mp3 — NPS & MSU Acoustic Atlas / Jennifer Jerrett, Public domain: https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bear_Eating_-_002.mp3
+- Yellowstone sound library - Grizzly Bears Roar - 001.mp3 — NPS & MSU Acoustic Atlas / Jennifer Jerrett, Public domain: https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bears_Roar_-_001.mp3
+- Yellowstone sound library - Grizzly Bear vocalizations - 001.mp3 — NPS & MSU Acoustic Atlas / Jennifer Jerrett, Public domain: https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bear_vocalizations_-_001.mp3
+- Alligatorhiss.ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:Alligatorhiss.ogg
+- Rattlesnake.ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg
+- Baby Wood Storks (Mycteria americana).ogg — U.S. Fish and Wildlife Service, Public domain: https://commons.wikimedia.org/wiki/File:Baby_Wood_Storks_(Mycteria_americana).ogg
+- Elephant voice - trumpeting.ogg — தகவலுழவன், CC0: https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg
