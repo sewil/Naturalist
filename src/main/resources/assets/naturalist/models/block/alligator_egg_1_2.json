@@ -1,39 +1,39 @@
 {
   "parent": "minecraft:block/block",
   "textures": {
-    "all": "naturalist:block/glow_goop",
-    "particle": "naturalist:block/glow_goop"
+    "egg": "naturalist:block/alligator_egg_very_cracked",
+    "particle": "naturalist:block/alligator_egg_very_cracked"
   },
   "elements": [
     {
       "from": [
-        3,
+        6,
         0,
-        3
+        4
       ],
       "to": [
-        13,
-        2,
-        13
+        10,
+        4,
+        10
       ],
       "faces": {
         "north": {
-          "texture": "#all"
+          "texture": "#egg"
         },
         "south": {
-          "texture": "#all"
+          "texture": "#egg"
         },
         "east": {
-          "texture": "#all"
+          "texture": "#egg"
         },
         "west": {
-          "texture": "#all"
+          "texture": "#egg"
         },
         "up": {
-          "texture": "#all"
+          "texture": "#egg"
         },
         "down": {
-          "texture": "#all"
+          "texture": "#egg"
         }
       }
     }

@@ -1,0 +1,74 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "pod": "naturalist:block/chrysalis",
+    "silk": "minecraft:block/white_wool",
+    "particle": "naturalist:block/chrysalis"
+  },
+  "elements": [
+    {
+      "from": [
+        4.0,
+        3,
+        1
+      ],
+      "to": [
+        12.0,
+        12,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pod"
+        },
+        "south": {
+          "texture": "#pod"
+        },
+        "east": {
+          "texture": "#pod"
+        },
+        "west": {
+          "texture": "#pod"
+        },
+        "up": {
+          "texture": "#pod"
+        },
+        "down": {
+          "texture": "#pod"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        12,
+        1
+      ],
+      "to": [
+        8.5,
+        14,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#silk"
+        },
+        "south": {
+          "texture": "#silk"
+        },
+        "east": {
+          "texture": "#silk"
+        },
+        "west": {
+          "texture": "#silk"
+        },
+        "up": {
+          "texture": "#silk"
+        },
+        "down": {
+          "texture": "#silk"
+        }
+      }
+    }
+  ]
+}

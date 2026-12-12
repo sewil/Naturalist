@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "all": "naturalist:block/animal_crate"
+    "side": "naturalist:block/animal_crate_side",
+    "top": "naturalist:block/animal_crate_top",
+    "bottom": "naturalist:block/animal_crate_top"
   }
 }

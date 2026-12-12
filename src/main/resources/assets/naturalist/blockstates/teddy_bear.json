@@ -1,7 +1,19 @@
 {
   "variants": {
-    "": {
+    "facing=north": {
       "model": "naturalist:block/teddy_bear"
+    },
+    "facing=east": {
+      "model": "naturalist:block/teddy_bear",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "naturalist:block/teddy_bear",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "naturalist:block/teddy_bear",
+      "y": 270
     }
   }
 }

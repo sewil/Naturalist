@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "goop": "naturalist:block/glow_goop",
+    "particle": "naturalist:block/glow_goop"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        1,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#goop"
+        },
+        "south": {
+          "texture": "#goop"
+        },
+        "east": {
+          "texture": "#goop"
+        },
+        "west": {
+          "texture": "#goop"
+        },
+        "up": {
+          "texture": "#goop"
+        },
+        "down": {
+          "texture": "#goop"
+        }
+      }
+    }
+  ]
+}

@@ -1,7 +1,220 @@
 {
   "variants": {
-    "": {
-      "model": "naturalist:block/alligator_egg"
-    }
+    "eggs=1,hatch=0": [
+      {
+        "model": "naturalist:block/alligator_egg_1_0",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_0",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_0",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_0",
+        "y": 270
+      }
+    ],
+    "eggs=2,hatch=0": [
+      {
+        "model": "naturalist:block/alligator_egg_2_0",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_0",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_0",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_0",
+        "y": 270
+      }
+    ],
+    "eggs=3,hatch=0": [
+      {
+        "model": "naturalist:block/alligator_egg_3_0",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_0",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_0",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_0",
+        "y": 270
+      }
+    ],
+    "eggs=4,hatch=0": [
+      {
+        "model": "naturalist:block/alligator_egg_4_0",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_0",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_0",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_0",
+        "y": 270
+      }
+    ],
+    "eggs=1,hatch=1": [
+      {
+        "model": "naturalist:block/alligator_egg_1_1",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_1",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_1",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_1",
+        "y": 270
+      }
+    ],
+    "eggs=2,hatch=1": [
+      {
+        "model": "naturalist:block/alligator_egg_2_1",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_1",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_1",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_1",
+        "y": 270
+      }
+    ],
+    "eggs=3,hatch=1": [
+      {
+        "model": "naturalist:block/alligator_egg_3_1",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_1",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_1",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_1",
+        "y": 270
+      }
+    ],
+    "eggs=4,hatch=1": [
+      {
+        "model": "naturalist:block/alligator_egg_4_1",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_1",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_1",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_1",
+        "y": 270
+      }
+    ],
+    "eggs=1,hatch=2": [
+      {
+        "model": "naturalist:block/alligator_egg_1_2",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_2",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_2",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_1_2",
+        "y": 270
+      }
+    ],
+    "eggs=2,hatch=2": [
+      {
+        "model": "naturalist:block/alligator_egg_2_2",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_2",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_2",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_2_2",
+        "y": 270
+      }
+    ],
+    "eggs=3,hatch=2": [
+      {
+        "model": "naturalist:block/alligator_egg_3_2",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_2",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_2",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_3_2",
+        "y": 270
+      }
+    ],
+    "eggs=4,hatch=2": [
+      {
+        "model": "naturalist:block/alligator_egg_4_2",
+        "y": 0
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_2",
+        "y": 90
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_2",
+        "y": 180
+      },
+      {
+        "model": "naturalist:block/alligator_egg_4_2",
+        "y": 270
+      }
+    ]
   }
 }

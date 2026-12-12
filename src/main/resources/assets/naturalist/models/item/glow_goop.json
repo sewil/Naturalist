@@ -1,3 +1,6 @@
 {
-  "parent": "naturalist:block/glow_goop"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "naturalist:item/glow_goop"
+  }
 }

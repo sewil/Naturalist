@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
-      "model": "naturalist:block/glow_goop"
+    "goop=1": {
+      "model": "naturalist:block/glow_goop_1"
+    },
+    "goop=2": {
+      "model": "naturalist:block/glow_goop_2"
+    },
+    "goop=3": {
+      "model": "naturalist:block/glow_goop_3"
     }
   }
 }

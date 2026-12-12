@@ -1,6 +1,14 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "naturalist:item/moth"
-  }
+    "layer0": "naturalist:item/moth_polyphemus"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "variant": 0.5
+      },
+      "model": "naturalist:item/moth_domestic_silk"
+    }
+  ]
 }

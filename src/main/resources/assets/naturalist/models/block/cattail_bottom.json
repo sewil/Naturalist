@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "naturalist:block/cattail"
+    "cross": "naturalist:block/cattail_bottom"
   }
 }

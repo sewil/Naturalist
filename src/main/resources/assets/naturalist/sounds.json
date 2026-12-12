@@ -5,7 +5,17 @@
         "name": "minecraft:entity.cat.hiss",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.snake_hiss"
+  },
+  "entity.snake.hiss": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.hiss",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.snake_hiss"
   },
   "snake_hurt": {
     "sounds": [
@@ -13,7 +23,17 @@
         "name": "minecraft:entity.cat.hiss",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.snake_hurt"
+  },
+  "entity.snake.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.hiss",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.snake_hurt"
   },
   "snake_rattle": {
     "sounds": [
@@ -21,7 +41,17 @@
         "name": "minecraft:block.note_block.snare",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.snake_rattle"
+  },
+  "entity.snake.rattle": {
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.snare",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.snake_rattle"
   },
   "snail_crush": {
     "sounds": [
@@ -29,7 +59,17 @@
         "name": "minecraft:entity.turtle.egg_crack",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.snail_crush"
+  },
+  "entity.snail.crush": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_crack",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.snail_crush"
   },
   "snail_forward": {
     "sounds": [
@@ -37,7 +77,17 @@
         "name": "minecraft:block.slime_block.step",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.snail_forward"
+  },
+  "entity.snail.forward": {
+    "sounds": [
+      {
+        "name": "minecraft:block.slime_block.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.snail_forward"
   },
   "snail_back": {
     "sounds": [
@@ -45,7 +95,17 @@
         "name": "minecraft:block.slime_block.step",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.snail_back"
+  },
+  "entity.snail.back": {
+    "sounds": [
+      {
+        "name": "minecraft:block.slime_block.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.snail_back"
   },
   "bucket_fill_snail": {
     "sounds": [
@@ -53,7 +113,17 @@
         "name": "minecraft:block.slime_block.step",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bucket_fill_snail"
+  },
+  "item.bucket.fill_snail": {
+    "sounds": [
+      {
+        "name": "minecraft:block.slime_block.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bucket_fill_snail"
   },
   "bucket_empty_snail": {
     "sounds": [
@@ -61,7 +131,17 @@
         "name": "minecraft:block.slime_block.step",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bucket_empty_snail"
+  },
+  "item.bucket.empty_snail": {
+    "sounds": [
+      {
+        "name": "minecraft:block.slime_block.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bucket_empty_snail"
   },
   "bird_hurt": {
     "sounds": [
@@ -69,7 +149,17 @@
         "name": "minecraft:entity.parrot.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_hurt"
+  },
+  "entity.bird.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_hurt"
   },
   "bird_death": {
     "sounds": [
@@ -77,7 +167,17 @@
         "name": "minecraft:entity.parrot.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_death"
+  },
+  "entity.bird.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_death"
   },
   "bird_eat": {
     "sounds": [
@@ -85,7 +185,17 @@
         "name": "minecraft:entity.parrot.eat",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_eat"
+  },
+  "entity.bird.eat": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.eat",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_eat"
   },
   "bird_fly": {
     "sounds": [
@@ -93,7 +203,17 @@
         "name": "minecraft:entity.parrot.fly",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_fly"
+  },
+  "entity.bird.fly": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.fly",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_fly"
   },
   "bird_ambient_bluejay": {
     "sounds": [
@@ -101,7 +221,17 @@
         "name": "minecraft:entity.parrot.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_bluejay"
+  },
+  "entity.bird.ambient_bluejay": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_bluejay"
   },
   "bird_ambient_canary": {
     "sounds": [
@@ -109,7 +239,17 @@
         "name": "minecraft:entity.parrot.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_canary"
+  },
+  "entity.bird.ambient_canary": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_canary"
   },
   "bird_ambient_robin": {
     "sounds": [
@@ -117,7 +257,17 @@
         "name": "minecraft:entity.parrot.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_robin"
+  },
+  "entity.bird.ambient_robin": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_robin"
   },
   "bird_ambient_cardinal": {
     "sounds": [
@@ -125,7 +275,17 @@
         "name": "minecraft:entity.parrot.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_cardinal"
+  },
+  "entity.bird.ambient_cardinal": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bird_ambient_cardinal"
   },
   "firefly_hurt": {
     "sounds": [
@@ -133,7 +293,17 @@
         "name": "minecraft:entity.bat.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.firefly_hurt"
+  },
+  "entity.firefly.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.bat.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.firefly_hurt"
   },
   "firefly_death": {
     "sounds": [
@@ -141,7 +311,17 @@
         "name": "minecraft:entity.bat.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.firefly_death"
+  },
+  "entity.firefly.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.bat.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.firefly_death"
   },
   "firefly_hide": {
     "sounds": [
@@ -149,7 +329,17 @@
         "name": "minecraft:entity.bat.takeoff",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.firefly_hide"
+  },
+  "entity.firefly.hide": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.bat.takeoff",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.firefly_hide"
   },
   "bear_hurt": {
     "sounds": [
@@ -157,7 +347,17 @@
         "name": "minecraft:entity.polar_bear.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_hurt"
+  },
+  "entity.bear.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.polar_bear.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_hurt"
   },
   "bear_death": {
     "sounds": [
@@ -165,7 +365,17 @@
         "name": "minecraft:entity.polar_bear.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_death"
+  },
+  "entity.bear.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.polar_bear.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_death"
   },
   "bear_ambient": {
     "sounds": [
@@ -173,7 +383,17 @@
         "name": "minecraft:entity.polar_bear.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_ambient"
+  },
+  "entity.bear.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.polar_bear.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_ambient"
   },
   "bear_ambient_baby": {
     "sounds": [
@@ -181,7 +401,17 @@
         "name": "minecraft:entity.polar_bear.ambient_baby",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_ambient_baby"
+  },
+  "entity.bear.ambient_baby": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.polar_bear.ambient_baby",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_ambient_baby"
   },
   "bear_hurt_baby": {
     "sounds": [
@@ -189,7 +419,17 @@
         "name": "minecraft:entity.polar_bear.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_hurt_baby"
+  },
+  "entity.bear.hurt_baby": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.polar_bear.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_hurt_baby"
   },
   "bear_sleep": {
     "sounds": [
@@ -197,7 +437,17 @@
         "name": "minecraft:entity.fox.sleep",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_sleep"
+  },
+  "entity.bear.sleep": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.fox.sleep",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_sleep"
   },
   "bear_sniff": {
     "sounds": [
@@ -205,7 +455,17 @@
         "name": "minecraft:entity.fox.sniff",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_sniff"
+  },
+  "entity.bear.sniff": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.fox.sniff",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_sniff"
   },
   "bear_spit": {
     "sounds": [
@@ -213,7 +473,17 @@
         "name": "minecraft:entity.llama.spit",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_spit"
+  },
+  "entity.bear.spit": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.llama.spit",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_spit"
   },
   "bear_eat": {
     "sounds": [
@@ -221,7 +491,17 @@
         "name": "minecraft:entity.generic.eat",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bear_eat"
+  },
+  "entity.bear.eat": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.eat",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bear_eat"
   },
   "deer_ambient": {
     "sounds": [
@@ -229,7 +509,17 @@
         "name": "minecraft:entity.horse.breathe",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.deer_ambient"
+  },
+  "entity.deer.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.horse.breathe",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.deer_ambient"
   },
   "deer_hurt": {
     "sounds": [
@@ -237,7 +527,17 @@
         "name": "minecraft:entity.sheep.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.deer_hurt"
+  },
+  "entity.deer.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.sheep.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.deer_hurt"
   },
   "deer_ambient_baby": {
     "sounds": [
@@ -245,7 +545,17 @@
         "name": "minecraft:entity.sheep.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.deer_ambient_baby"
+  },
+  "entity.deer.ambient_baby": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.sheep.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.deer_ambient_baby"
   },
   "deer_hurt_baby": {
     "sounds": [
@@ -253,7 +563,17 @@
         "name": "minecraft:entity.sheep.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.deer_hurt_baby"
+  },
+  "entity.deer.hurt_baby": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.sheep.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.deer_hurt_baby"
   },
   "rhino_scrape": {
     "sounds": [
@@ -261,7 +581,17 @@
         "name": "minecraft:entity.ravager.step",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.rhino_scrape"
+  },
+  "entity.rhino.scrape": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.rhino_scrape"
   },
   "rhino_ambient": {
     "sounds": [
@@ -269,7 +599,17 @@
         "name": "minecraft:entity.ravager.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.rhino_ambient"
+  },
+  "entity.rhino.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.rhino_ambient"
   },
   "rhino_ambient_baby": {
     "sounds": [
@@ -277,7 +617,17 @@
         "name": "minecraft:entity.ravager.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.rhino_ambient_baby"
+  },
+  "entity.rhino.ambient_baby": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.rhino_ambient_baby"
   },
   "lion_hurt": {
     "sounds": [
@@ -285,7 +635,17 @@
         "name": "minecraft:entity.cat.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.lion_hurt"
+  },
+  "entity.lion.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.lion_hurt"
   },
   "lion_ambient": {
     "sounds": [
@@ -293,7 +653,17 @@
         "name": "minecraft:entity.cat.purr",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.lion_ambient"
+  },
+  "entity.lion.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cat.purr",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.lion_ambient"
   },
   "lion_roar": {
     "sounds": [
@@ -301,7 +671,17 @@
         "name": "minecraft:entity.ravager.roar",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.lion_roar"
+  },
+  "entity.lion.roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.roar",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.lion_roar"
   },
   "elephant_hurt": {
     "sounds": [
@@ -309,7 +689,17 @@
         "name": "minecraft:entity.ravager.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.elephant_hurt"
+  },
+  "entity.elephant.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.elephant_hurt"
   },
   "elephant_ambient": {
     "sounds": [
@@ -317,7 +707,17 @@
         "name": "minecraft:entity.ravager.celebrate",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.elephant_ambient"
+  },
+  "entity.elephant.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.celebrate",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.elephant_ambient"
   },
   "zebra_ambient": {
     "sounds": [
@@ -325,7 +725,17 @@
         "name": "minecraft:entity.donkey.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_ambient"
+  },
+  "entity.zebra.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.donkey.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_ambient"
   },
   "zebra_hurt": {
     "sounds": [
@@ -333,7 +743,17 @@
         "name": "minecraft:entity.donkey.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_hurt"
+  },
+  "entity.zebra.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.donkey.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_hurt"
   },
   "zebra_death": {
     "sounds": [
@@ -341,7 +761,17 @@
         "name": "minecraft:entity.donkey.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_death"
+  },
+  "entity.zebra.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.donkey.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_death"
   },
   "zebra_eat": {
     "sounds": [
@@ -349,7 +779,17 @@
         "name": "minecraft:entity.horse.eat",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_eat"
+  },
+  "entity.zebra.eat": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.horse.eat",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_eat"
   },
   "zebra_breathe": {
     "sounds": [
@@ -357,7 +797,17 @@
         "name": "minecraft:entity.horse.breathe",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_breathe"
+  },
+  "entity.zebra.breathe": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.horse.breathe",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_breathe"
   },
   "zebra_angry": {
     "sounds": [
@@ -365,7 +815,17 @@
         "name": "minecraft:entity.horse.angry",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_angry"
+  },
+  "entity.zebra.angry": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.horse.angry",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_angry"
   },
   "zebra_jump": {
     "sounds": [
@@ -373,7 +833,17 @@
         "name": "minecraft:entity.horse.jump",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.zebra_jump"
+  },
+  "entity.zebra.jump": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.horse.jump",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.zebra_jump"
   },
   "vulture_ambient": {
     "sounds": [
@@ -381,7 +851,17 @@
         "name": "minecraft:entity.parrot.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.vulture_ambient"
+  },
+  "entity.vulture.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.vulture_ambient"
   },
   "vulture_hurt": {
     "sounds": [
@@ -389,7 +869,17 @@
         "name": "minecraft:entity.parrot.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.vulture_hurt"
+  },
+  "entity.vulture.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.vulture_hurt"
   },
   "vulture_death": {
     "sounds": [
@@ -397,7 +887,17 @@
         "name": "minecraft:entity.parrot.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.vulture_death"
+  },
+  "entity.vulture.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.parrot.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.vulture_death"
   },
   "giraffe_ambient": {
     "sounds": [
@@ -405,7 +905,17 @@
         "name": "minecraft:entity.llama.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.giraffe_ambient"
+  },
+  "entity.giraffe.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.llama.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.giraffe_ambient"
   },
   "hippo_ambient": {
     "sounds": [
@@ -413,7 +923,17 @@
         "name": "minecraft:entity.hoglin.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.hippo_ambient"
+  },
+  "entity.hippo.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.hoglin.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.hippo_ambient"
   },
   "hippo_hurt": {
     "sounds": [
@@ -421,7 +941,17 @@
         "name": "minecraft:entity.hoglin.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.hippo_hurt"
+  },
+  "entity.hippo.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.hoglin.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.hippo_hurt"
   },
   "boar_ambient": {
     "sounds": [
@@ -429,7 +959,17 @@
         "name": "minecraft:entity.hoglin.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.boar_ambient"
+  },
+  "entity.boar.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.hoglin.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.boar_ambient"
   },
   "boar_hurt": {
     "sounds": [
@@ -437,7 +977,17 @@
         "name": "minecraft:entity.pig.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.boar_hurt"
+  },
+  "entity.boar.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.pig.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.boar_hurt"
   },
   "boar_death": {
     "sounds": [
@@ -445,7 +995,17 @@
         "name": "minecraft:entity.pig.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.boar_death"
+  },
+  "entity.boar.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.pig.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.boar_death"
   },
   "hyena_ambient": {
     "sounds": [
@@ -453,7 +1013,17 @@
         "name": "minecraft:entity.fox.screech",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.hyena_ambient"
+  },
+  "entity.hyena.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.fox.screech",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.hyena_ambient"
   },
   "hyena_hurt": {
     "sounds": [
@@ -461,7 +1031,17 @@
         "name": "minecraft:entity.wolf.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.hyena_hurt"
+  },
+  "entity.hyena.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.wolf.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.hyena_hurt"
   },
   "ostrich_ambient": {
     "sounds": [
@@ -469,7 +1049,17 @@
         "name": "minecraft:entity.chicken.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_ambient"
+  },
+  "entity.ostrich.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_ambient"
   },
   "ostrich_hurt": {
     "sounds": [
@@ -477,7 +1067,17 @@
         "name": "minecraft:entity.chicken.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_hurt"
+  },
+  "entity.ostrich.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_hurt"
   },
   "ostrich_death": {
     "sounds": [
@@ -485,7 +1085,17 @@
         "name": "minecraft:entity.chicken.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_death"
+  },
+  "entity.ostrich.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_death"
   },
   "ostrich_egg_break": {
     "sounds": [
@@ -493,7 +1103,17 @@
         "name": "minecraft:entity.turtle.egg_break",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_egg_break"
+  },
+  "entity.ostrich.egg_break": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_break",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_egg_break"
   },
   "ostrich_egg_crack": {
     "sounds": [
@@ -501,7 +1121,17 @@
         "name": "minecraft:entity.turtle.egg_crack",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_egg_crack"
+  },
+  "entity.ostrich.egg_crack": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_crack",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_egg_crack"
   },
   "ostrich_egg_hatch": {
     "sounds": [
@@ -509,7 +1139,17 @@
         "name": "minecraft:entity.turtle.egg_hatch",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_egg_hatch"
+  },
+  "entity.ostrich.egg_hatch": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_hatch",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.ostrich_egg_hatch"
   },
   "alligator_egg_break": {
     "sounds": [
@@ -517,7 +1157,17 @@
         "name": "minecraft:entity.turtle.egg_break",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_egg_break"
+  },
+  "entity.alligator.egg_break": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_break",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_egg_break"
   },
   "alligator_egg_crack": {
     "sounds": [
@@ -525,7 +1175,17 @@
         "name": "minecraft:entity.turtle.egg_crack",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_egg_crack"
+  },
+  "entity.alligator.egg_crack": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_crack",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_egg_crack"
   },
   "alligator_egg_hatch": {
     "sounds": [
@@ -533,7 +1193,17 @@
         "name": "minecraft:entity.turtle.egg_hatch",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_egg_hatch"
+  },
+  "entity.alligator.egg_hatch": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_hatch",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_egg_hatch"
   },
   "tortoise_egg_break": {
     "sounds": [
@@ -541,7 +1211,17 @@
         "name": "minecraft:entity.turtle.egg_break",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.tortoise_egg_break"
+  },
+  "entity.tortoise.egg_break": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_break",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.tortoise_egg_break"
   },
   "tortoise_egg_crack": {
     "sounds": [
@@ -549,7 +1229,17 @@
         "name": "minecraft:entity.turtle.egg_crack",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.tortoise_egg_crack"
+  },
+  "entity.tortoise.egg_crack": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_crack",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.tortoise_egg_crack"
   },
   "tortoise_egg_hatch": {
     "sounds": [
@@ -557,7 +1247,17 @@
         "name": "minecraft:entity.turtle.egg_hatch",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.tortoise_egg_hatch"
+  },
+  "entity.tortoise.egg_hatch": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.egg_hatch",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.tortoise_egg_hatch"
   },
   "alligator_ambient": {
     "sounds": [
@@ -565,7 +1265,17 @@
         "name": "minecraft:entity.ravager.stunned",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_ambient"
+  },
+  "entity.alligator.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.stunned",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_ambient"
   },
   "alligator_ambient_baby": {
     "sounds": [
@@ -573,7 +1283,17 @@
         "name": "minecraft:entity.turtle.ambient_land",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_ambient_baby"
+  },
+  "entity.alligator.ambient_baby": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.ambient_land",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_ambient_baby"
   },
   "alligator_hurt": {
     "sounds": [
@@ -581,7 +1301,17 @@
         "name": "minecraft:entity.turtle.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_hurt"
+  },
+  "entity.alligator.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_hurt"
   },
   "alligator_death": {
     "sounds": [
@@ -589,7 +1319,17 @@
         "name": "minecraft:entity.turtle.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.alligator_death"
+  },
+  "entity.alligator.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.turtle.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.alligator_death"
   },
   "catfish_flop": {
     "sounds": [
@@ -597,7 +1337,17 @@
         "name": "minecraft:entity.cod.flop",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.catfish_flop"
+  },
+  "entity.catfish.flop": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cod.flop",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.catfish_flop"
   },
   "bass_flop": {
     "sounds": [
@@ -605,7 +1355,17 @@
         "name": "minecraft:entity.cod.flop",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.bass_flop"
+  },
+  "entity.bass.flop": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.cod.flop",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.bass_flop"
   },
   "dragonfly_loop": {
     "sounds": [
@@ -613,7 +1373,17 @@
         "name": "minecraft:entity.bee.loop",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.dragonfly_loop"
+  },
+  "entity.dragonfly.loop": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.bee.loop",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.dragonfly_loop"
   },
   "duck_ambient": {
     "sounds": [
@@ -621,7 +1391,17 @@
         "name": "minecraft:entity.chicken.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.duck_ambient"
+  },
+  "entity.duck.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.duck_ambient"
   },
   "duck_hurt": {
     "sounds": [
@@ -629,7 +1409,17 @@
         "name": "minecraft:entity.chicken.hurt",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.duck_hurt"
+  },
+  "entity.duck.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.duck_hurt"
   },
   "duck_death": {
     "sounds": [
@@ -637,7 +1427,17 @@
         "name": "minecraft:entity.chicken.death",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.duck_death"
+  },
+  "entity.duck.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.death",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.duck_death"
   },
   "duck_step": {
     "sounds": [
@@ -645,7 +1445,17 @@
         "name": "minecraft:entity.chicken.step",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.duck_step"
+  },
+  "entity.duck.step": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.step",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.duck_step"
   },
   "rubber_ducky_ambient": {
     "sounds": [
@@ -653,7 +1463,17 @@
         "name": "minecraft:entity.chicken.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.rubber_ducky_ambient"
+  },
+  "entity.rubber_ducky.ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.rubber_ducky_ambient"
   },
   "rubber_ducky_hurt": {
     "sounds": [
@@ -661,7 +1481,17 @@
         "name": "minecraft:entity.chicken.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.rubber_ducky_hurt"
+  },
+  "entity.rubber_ducky.hurt": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.rubber_ducky_hurt"
   },
   "rubber_ducky_death": {
     "sounds": [
@@ -669,6 +1499,16 @@
         "name": "minecraft:entity.chicken.ambient",
         "type": "event"
       }
-    ]
+    ],
+    "subtitle": "subtitles.naturalist.rubber_ducky_death"
+  },
+  "entity.rubber_ducky.death": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.chicken.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "subtitles.naturalist.rubber_ducky_death"
   }
 }
